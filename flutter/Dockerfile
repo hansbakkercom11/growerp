@@ -48,7 +48,7 @@ WORKDIR /home/mobiledevops/growerp
 RUN melos exec flutter clean
 RUN melos clean
 RUN melos bootstrap
-RUN melos build --no-select && melos l10n --no-select; 
+RUN melos build --no-select && melos l10n;
 RUN melos exec flutter pub get
 VOLUME /home/mobiledevops/growerp/test
 

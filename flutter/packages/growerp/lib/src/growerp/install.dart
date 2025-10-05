@@ -59,7 +59,7 @@ void install(String growerpPath, String branch) {
   if (!exists(
       "$growerpPath/flutter/packages/growerp_core/lib/src/l10n/generated")) {
     logger.i('Create language translation files...');
-    run('melos l10n --no-select', workingDirectory: '$growerpPath/flutter');
+    run('melos l10n', workingDirectory: '$growerpPath/flutter');
   }
   logger.i("Install successfull, now starting the admin app with chrome\n"
       " You can create company and login, parameters are provided...");

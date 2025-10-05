@@ -48,7 +48,7 @@ RUN flutter --version
 RUN melos clean
 RUN melos bootstrap
 # localization
-RUN melos l10n --no-select
+RUN melos l10n
 # build
 RUN melos build --no-select
 # build flutter app

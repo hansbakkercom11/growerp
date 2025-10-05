@@ -201,7 +201,7 @@ GrowERP ใช้สถาปัตยกรรมแบบโมดูลาร
    export PATH="$PATH":"$HOME/.pub-cache/bin"
    melos clean
    melos bootstrap
-   melos l10n --no-select
+   melos l10n
    melos build --no-select
    
    # การเริ่มต้นปกติ

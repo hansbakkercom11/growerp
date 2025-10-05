@@ -34,7 +34,7 @@
             melos clean
             melos bootstrap
             melos build --no-select
-            melos l10n --no-select
+            melos l10n
             cd ../moqui
             export JAVA_HOME=$JDK11
             ./gradlew build
